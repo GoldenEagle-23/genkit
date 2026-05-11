@@ -16,7 +16,7 @@
     "typescript": "^5.6.3"
   },
   "dependencies": {
-    "genkit": "^1.0.4",
+    "genkit": "^1.33.0",
     "@genkit-ai/google-genai": "^1.0.4"
   }
 }
